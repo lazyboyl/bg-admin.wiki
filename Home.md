@@ -11,6 +11,14 @@ BAG管理系统是采用前后端分离的方式进行开发的，前端基于iv
 # BGA系列博客地址
 若大家有兴趣从头开始编写bg-admin这套前后端分离的框架，大家可以去访问我的《[spring boot 与 iview实现前后端分离架构](https://blog.csdn.net/linzhefeng89/column/info/37409)》这篇专栏，里面给大家讲解了从如何新建一个工程到最后的生产环境部署的完整过程。
 ## BGA相关章节列表
-1. [spring boot 与 iview 前后端分离架构之前端工程的构建以及IVIEW的引入](https://blog.csdn.net/linzhefeng89/article/details/89483368)
-
+1. [spring boot 与 iview 前后端分离架构之前端工程的构建以及IVIEW的引入（一）](https://blog.csdn.net/linzhefeng89/article/details/89483368)
+2. [spring boot 与 iview 前后端分离架构之登陆页面以及国际化的实现（二）](https://blog.csdn.net/linzhefeng89/article/details/89501739)
+3. [spring boot 与 iview 前后端分离架构之首页的实现（三）](https://blog.csdn.net/linzhefeng89/article/details/89576277)
+4. [spring boot 与 iview 前后端分离架构之数据库的设计（四）](https://blog.csdn.net/linzhefeng89/article/details/89857502)
+5. [spring boot 与 iview 前后端分离架构之后端工程的构建和mybatis插件的使用（五）](https://blog.csdn.net/linzhefeng89/article/details/89888801)
+6. [spring boot 与 iview 前后端分离架构之前后端交互的实现（六）](https://blog.csdn.net/linzhefeng89/article/details/90236546)
+7. [spring boot 与 iview 前后端分离架构之前端指定环境的实现（七）](https://blog.csdn.net/linzhefeng89/article/details/90287273)
+8. [spring boot 与 iview 前后端分离架构之接口文档的编写（八）](https://blog.csdn.net/linzhefeng89/article/details/90292545)
+9. [spring boot 与 iview 前后端分离架构之前端mock的实现（九）](https://blog.csdn.net/linzhefeng89/article/details/90412922)
+10. [spring boot 与 iview 前后端分离架构之接口文档的编写和所有mock数据的实现（十）](https://blog.csdn.net/linzhefeng89/article/details/90454444)
 
