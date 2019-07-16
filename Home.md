@@ -10,6 +10,7 @@ BAG管理系统是采用前后端分离的方式进行开发的，前端基于iv
 在我的CSDN的《[如何快速快速启动bg-admin这套框架](https://blog.csdn.net/linzhefeng89/article/details/96207519)》这篇博文中为大家专门讲解了如何快速开始。
 # BGA系列博客地址
 若大家有兴趣从头开始编写bg-admin这套前后端分离的框架，大家可以去访问我的《[spring boot 与 iview实现前后端分离架构](https://blog.csdn.net/linzhefeng89/column/info/37409)》这篇专栏，里面给大家讲解了从如何新建一个工程到最后的生产环境部署的完整过程。
-## BGA章节列表
+## BGA相关章节列表
+1. [spring boot 与 iview 前后端分离架构之前端工程的构建以及IVIEW的引入](https://blog.csdn.net/linzhefeng89/article/details/89483368)
 
 
